@@ -1,0 +1,2 @@
+# Preserve exact bytes: experiment provenance uses SHA-256 of source and CSV files.
+* -text
