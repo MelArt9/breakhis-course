@@ -1,0 +1,13 @@
+{
+  "clean_replay_audit.csv": "d8f9e5a6046b94c0c879b0567ce59a824e808c970d56af15ab45c3ff744c8955",
+  "config.json": "5c12cb45de5e8267f24825373a58118b604377db5d1110620955550bada24f97",
+  "ig_cases.csv": "6a07abd0412fc5580cf8284c37da5289fbd694a9629e1e09abc1d2178c12df75",
+  "ig_complete.json": "a38c4c50d1a14ac24d90b256faa13e1219063a48961c56ceaba23965792e6ecb",
+  "ig_diagnostics.csv": "f0cb490c3a87bcbf5c5cae91b41fc002d36be0a168e6744e5e724405a3df7dd5",
+  "ig_error_coverage.csv": "82a32f5f84d98287d6fbc9b337b6b73cde35f2ec34222d8e4bad4c5836bb5465",
+  "ig_maps.npz": "cd0ce394eb21187b90ddd3a536be7e53ce482c5210c7ec9f470f251397c212b5",
+  "provenance.json": "c458428797a55c9fba58c072257f1df84d0642cb725be97405404f1022dcc367",
+  "robustness_groups.csv": "e808f315c7ac7c3ae49c16d9f4ea860daea54730a54fd1438f6a1dcbb4b060a9",
+  "robustness_images.csv": "d3aa3c8dd6dd05dae87f0e6ad9eeb555816f057d2204aaf90853aa3b87964aa7",
+  "robustness_metrics.csv": "4d530146bc953f18a5e393a2a1a761967762e7a547ff3c443d81dcc23ed604df"
+}

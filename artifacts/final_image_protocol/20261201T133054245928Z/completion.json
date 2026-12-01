@@ -1,0 +1,9 @@
+{
+  "status": "complete",
+  "completed_at": "2026-12-01T13:35:55.888645+00:00",
+  "frozen_sha256": "cb158ea58f4ddf543d83713f6b5cb616d9ff8f01e9d9875d1c7dcd83c128c328",
+  "selected_checkpoints": 25,
+  "history_rows": 180,
+  "test_rows": 25,
+  "validation_family_winner": "Swin"
+}

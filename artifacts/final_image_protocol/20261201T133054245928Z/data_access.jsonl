@@ -1,0 +1,47 @@
+{"time": "2026-12-01T13:30:55.180387+00:00", "kind": "protocol_locked", "config_sha256": "e237832f25b6c08d9104693d5b1e9c5a0a623d8e102cd35e786cd99bd591dde3", "checkpoint_count": 0}
+{"time": "2026-12-01T13:30:55.187220+00:00", "kind": "decode_begin", "fold": "fold_1", "role": "train_val", "n": 1305, "frozen_sha256": null}
+{"time": "2026-12-01T13:30:56.577619+00:00", "kind": "decode_complete", "fold": "fold_1", "role": "train_val", "n": 1305}
+{"time": "2026-12-01T13:31:51.394082+00:00", "kind": "decode_begin", "fold": "fold_2", "role": "train_val", "n": 1334, "frozen_sha256": null}
+{"time": "2026-12-01T13:31:52.841987+00:00", "kind": "decode_complete", "fold": "fold_2", "role": "train_val", "n": 1334}
+{"time": "2026-12-01T13:32:45.165936+00:00", "kind": "decode_begin", "fold": "fold_3", "role": "train_val", "n": 1349, "frozen_sha256": null}
+{"time": "2026-12-01T13:32:46.673559+00:00", "kind": "decode_complete", "fold": "fold_3", "role": "train_val", "n": 1349}
+{"time": "2026-12-01T13:33:40.901767+00:00", "kind": "decode_begin", "fold": "fold_4", "role": "train_val", "n": 1350, "frozen_sha256": null}
+{"time": "2026-12-01T13:33:42.342180+00:00", "kind": "decode_complete", "fold": "fold_4", "role": "train_val", "n": 1350}
+{"time": "2026-12-01T13:34:33.267703+00:00", "kind": "decode_begin", "fold": "fold_5", "role": "train_val", "n": 1342, "frozen_sha256": null}
+{"time": "2026-12-01T13:34:34.712785+00:00", "kind": "decode_complete", "fold": "fold_5", "role": "train_val", "n": 1342}
+{"time": "2026-12-01T13:35:27.339986+00:00", "kind": "all_selections_frozen", "count": 25, "frozen_sha256": "cb158ea58f4ddf543d83713f6b5cb616d9ff8f01e9d9875d1c7dcd83c128c328", "winner": "Swin"}
+{"time": "2026-12-01T13:35:28.461475+00:00", "kind": "decode_begin", "fold": "fold_1", "role": "test", "n": 365, "frozen_sha256": "cb158ea58f4ddf543d83713f6b5cb616d9ff8f01e9d9875d1c7dcd83c128c328"}
+{"time": "2026-12-01T13:35:28.874335+00:00", "kind": "decode_complete", "fold": "fold_1", "role": "test", "n": 365}
+{"time": "2026-12-01T13:35:29.019854+00:00", "kind": "test_scored", "fold": "fold_1", "variant": "CNN", "checkpoint_sha256": "cce5edb775a7110bdbf754e4e868ae01e9c281623598c24433076fac8ca54b30"}
+{"time": "2026-12-01T13:35:31.571658+00:00", "kind": "test_scored", "fold": "fold_1", "variant": "ConvNeXt_A", "checkpoint_sha256": "499b71367e983ec508ac0141e0efa3865a4ef4ed6744f9f4ca9ea2e2942acd83"}
+{"time": "2026-12-01T13:35:32.010508+00:00", "kind": "test_scored", "fold": "fold_1", "variant": "ConvNeXt_B", "checkpoint_sha256": "89bedf2da7fbaf89ba1179910db0737a4f75cc7d65f0a54f0050b58ee046da42"}
+{"time": "2026-12-01T13:35:32.566590+00:00", "kind": "test_scored", "fold": "fold_1", "variant": "Swin_A", "checkpoint_sha256": "b6850ec0639ee4c8e7b536ac71792d556136687a27c2ffae5957cfb2c9236184"}
+{"time": "2026-12-01T13:35:33.131487+00:00", "kind": "test_scored", "fold": "fold_1", "variant": "Swin_B", "checkpoint_sha256": "331d23f0d9315b7be68951312d931c02b715bf4b93da309f13dcf601e85c2f20"}
+{"time": "2026-12-01T13:35:34.235563+00:00", "kind": "decode_begin", "fold": "fold_2", "role": "test", "n": 336, "frozen_sha256": "cb158ea58f4ddf543d83713f6b5cb616d9ff8f01e9d9875d1c7dcd83c128c328"}
+{"time": "2026-12-01T13:35:34.583232+00:00", "kind": "decode_complete", "fold": "fold_2", "role": "test", "n": 336}
+{"time": "2026-12-01T13:35:34.724245+00:00", "kind": "test_scored", "fold": "fold_2", "variant": "CNN", "checkpoint_sha256": "6538d2b861708af2f698eb1f889f7e53df7f641727572c0f543041be1c82c13c"}
+{"time": "2026-12-01T13:35:35.205105+00:00", "kind": "test_scored", "fold": "fold_2", "variant": "ConvNeXt_A", "checkpoint_sha256": "682aeda9620d1af5b07b295807d1a945272ecfd8a03a81d9643aef86f21bd435"}
+{"time": "2026-12-01T13:35:35.619393+00:00", "kind": "test_scored", "fold": "fold_2", "variant": "ConvNeXt_B", "checkpoint_sha256": "aa0467d7d2f974e1767099cc86babf7d72e6ae6acc753b0264de8edef060feac"}
+{"time": "2026-12-01T13:35:36.143385+00:00", "kind": "test_scored", "fold": "fold_2", "variant": "Swin_A", "checkpoint_sha256": "08becf09a96077ca94f2e983e59081cac0aacfe2288998d5bd729849de8ac069"}
+{"time": "2026-12-01T13:35:36.673027+00:00", "kind": "test_scored", "fold": "fold_2", "variant": "Swin_B", "checkpoint_sha256": "2e8f993ecd756f8c9dad5e914781f6f63d25bd87a1bee5919d31a28989968946"}
+{"time": "2026-12-01T13:35:37.779207+00:00", "kind": "decode_begin", "fold": "fold_3", "role": "test", "n": 321, "frozen_sha256": "cb158ea58f4ddf543d83713f6b5cb616d9ff8f01e9d9875d1c7dcd83c128c328"}
+{"time": "2026-12-01T13:35:38.128738+00:00", "kind": "decode_complete", "fold": "fold_3", "role": "test", "n": 321}
+{"time": "2026-12-01T13:35:38.295848+00:00", "kind": "test_scored", "fold": "fold_3", "variant": "CNN", "checkpoint_sha256": "060abc136d2f54f6c0173838b49c25a6006150789efddf45f0c06f505547e9c1"}
+{"time": "2026-12-01T13:35:39.631336+00:00", "kind": "test_scored", "fold": "fold_3", "variant": "ConvNeXt_A", "checkpoint_sha256": "87679f6496c19a484561ff5476a7f5c8506bed72f625ac58744e73b285f416f4"}
+{"time": "2026-12-01T13:35:40.053961+00:00", "kind": "test_scored", "fold": "fold_3", "variant": "ConvNeXt_B", "checkpoint_sha256": "15c51d7e7702fec9401e504fdfb1a15d96cc51e93527387b545ff0a3a82bb1d5"}
+{"time": "2026-12-01T13:35:40.577494+00:00", "kind": "test_scored", "fold": "fold_3", "variant": "Swin_A", "checkpoint_sha256": "f0f6321cdcf0bef2769a286c69e54700d48c7efe807d46b2ff536e1c6f4e1978"}
+{"time": "2026-12-01T13:35:41.113775+00:00", "kind": "test_scored", "fold": "fold_3", "variant": "Swin_B", "checkpoint_sha256": "ca79946a1200b5fcd5c4b62c339c9f60aad510a030bb71e1e65fa66067c29bfc"}
+{"time": "2026-12-01T13:35:42.223460+00:00", "kind": "decode_begin", "fold": "fold_4", "role": "test", "n": 320, "frozen_sha256": "cb158ea58f4ddf543d83713f6b5cb616d9ff8f01e9d9875d1c7dcd83c128c328"}
+{"time": "2026-12-01T13:35:42.571407+00:00", "kind": "decode_complete", "fold": "fold_4", "role": "test", "n": 320}
+{"time": "2026-12-01T13:35:42.704728+00:00", "kind": "test_scored", "fold": "fold_4", "variant": "CNN", "checkpoint_sha256": "a785a86f1270fd8d64c225d3bfc8f95b48cb4dfca4938878f1c3bf7317212955"}
+{"time": "2026-12-01T13:35:43.117412+00:00", "kind": "test_scored", "fold": "fold_4", "variant": "ConvNeXt_A", "checkpoint_sha256": "62573954d023ab3ea97134c052bbf2f89fef763bab9ea4a7e81229984da867d9"}
+{"time": "2026-12-01T13:35:43.522479+00:00", "kind": "test_scored", "fold": "fold_4", "variant": "ConvNeXt_B", "checkpoint_sha256": "0fc05e1f3794a6b91e4598529443fa79f1a13bc96cb248c9d2a30d483b7a72d4"}
+{"time": "2026-12-01T13:35:44.032941+00:00", "kind": "test_scored", "fold": "fold_4", "variant": "Swin_A", "checkpoint_sha256": "51dd46cc8eb5486745482128c57ad8ede5fe0a12d16c2bd07f2a41fc1bda7542"}
+{"time": "2026-12-01T13:35:44.548082+00:00", "kind": "test_scored", "fold": "fold_4", "variant": "Swin_B", "checkpoint_sha256": "75a123068d722f43ef4d2648e2f6a92411e7e18689648d468ec5c4923a4e1220"}
+{"time": "2026-12-01T13:35:45.655550+00:00", "kind": "decode_begin", "fold": "fold_5", "role": "test", "n": 328, "frozen_sha256": "cb158ea58f4ddf543d83713f6b5cb616d9ff8f01e9d9875d1c7dcd83c128c328"}
+{"time": "2026-12-01T13:35:46.021570+00:00", "kind": "decode_complete", "fold": "fold_5", "role": "test", "n": 328}
+{"time": "2026-12-01T13:35:46.160080+00:00", "kind": "test_scored", "fold": "fold_5", "variant": "CNN", "checkpoint_sha256": "ce5967e4f5b771432f80c9d93e580b239ea87ba73f240390b48e9a6968c3bc04"}
+{"time": "2026-12-01T13:35:48.704990+00:00", "kind": "test_scored", "fold": "fold_5", "variant": "ConvNeXt_A", "checkpoint_sha256": "11feb71b44b69427630ce5e127a623091fab962edc200126120d3776edaeb8af"}
+{"time": "2026-12-01T13:35:49.132032+00:00", "kind": "test_scored", "fold": "fold_5", "variant": "ConvNeXt_B", "checkpoint_sha256": "ff4d757faf83cb2ffcfcc94bb321a823a51464ddbc1c33b866aafddce6cfcc5f"}
+{"time": "2026-12-01T13:35:49.637588+00:00", "kind": "test_scored", "fold": "fold_5", "variant": "Swin_A", "checkpoint_sha256": "8c5bc8080df83c6f27a5f7dd587f96c4fcab9dd75469d55d5683391186952f6d"}
+{"time": "2026-12-01T13:35:50.149507+00:00", "kind": "test_scored", "fold": "fold_5", "variant": "Swin_B", "checkpoint_sha256": "d49150d456f710be63a53400ce1e0e3a4c3a227ab0e602b636895846625add1d"}

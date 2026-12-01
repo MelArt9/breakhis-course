@@ -1,0 +1,8 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "dtype": "autocast float16",
+  "layout": "channels_last",
+  "input": "resident synthetic zeros; no preprocessing/transfer/softmax",
+  "timing": "CUDA events forward only; synchronize each repeat; median100 after20 warmup",
+  "weights": "selected fold1 CNN/B; A/B identical architecture"
+}

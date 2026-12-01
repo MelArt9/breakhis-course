@@ -1,0 +1,7 @@
+family,outcome,available,selected,exception
+CNN,FP,151,1,
+CNN,FN,175,1,
+ConvNeXt,FP,222,1,
+ConvNeXt,FN,82,2,
+Swin,FP,191,1,
+Swin,FN,109,1,

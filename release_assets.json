@@ -1,0 +1,34 @@
+{
+  "repository": "MelArt9/breakhis-course",
+  "tag": "final-v1",
+  "assets": [
+    {
+      "kind": "model",
+      "name": "CNN_fold_3_s42_CNN_cnn.pt",
+      "path": "artifacts/final_image_protocol/20261201T133054245928Z/CNN_fold_3_s42_CNN_cnn.pt",
+      "bytes": 1570997,
+      "sha256": "060abc136d2f54f6c0173838b49c25a6006150789efddf45f0c06f505547e9c1"
+    },
+    {
+      "kind": "model",
+      "name": "ConvNeXt_fold_2_s42_partial_partial.pt",
+      "path": "artifacts/final_image_protocol/20261201T133054245928Z/ConvNeXt_fold_2_s42_partial_partial.pt",
+      "bytes": 111348259,
+      "sha256": "aa0467d7d2f974e1767099cc86babf7d72e6ae6acc753b0264de8edef060feac"
+    },
+    {
+      "kind": "model",
+      "name": "Swin_fold_2_s42_partial_partial.pt",
+      "path": "artifacts/final_image_protocol/20261201T133054245928Z/Swin_fold_2_s42_partial_partial.pt",
+      "bytes": 110375925,
+      "sha256": "2e8f993ecd756f8c9dad5e914781f6f63d25bd87a1bee5919d31a28989968946"
+    },
+    {
+      "kind": "data",
+      "name": "breakhis-400x.zip",
+      "path": "data/raw/breakhis-400x.zip",
+      "bytes": 841973442,
+      "sha256": "35a11e6aca3e5134ca6fe48f249558a3005d8a10a66bf3fc697e16f0abe018a8"
+    }
+  ]
+}

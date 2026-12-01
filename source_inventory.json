@@ -1,0 +1,17 @@
+{
+  "source": "report/submission/code-models-minimal",
+  "original_runtime_protocol_sha256": "d5a49672888e5cf8b0716b2fe9a2ad4f912f6d01300b9a9d2608779543d3efcd",
+  "original_analysis_sha256": "f6a69a4a85572cb8375545922b0ed5318b00c9176b2da36f85d8dc2207f3b00b",
+  "original_notebook_sha256": "b0d2e2aa6a69fd423894455c4a583b469085c50c99aa626dc4cad01778155086",
+  "original_reader_sha256": "90423d7ba43b292a0120d5476ed2f159120b60e434e9646971ff63923256bd84",
+  "changes": [
+    "Notebook source cells preserved except explicit portability/default verification documentation; saved outputs regenerated for this bundle.",
+    "Reader verifies frozen metadata hashes for all25, bytes only of3 selected Release models;22 archived checkpoint bytes explicitly not validated.",
+    "Original runtime and analysis scripts remain byte-identical.",
+    "Reduced artifact_hashes.json retained from minimal source; all retained source hashes unchanged."
+  ],
+  "original_inventory_sha256": {
+    "artifacts/final_image_analysis/artifact_hashes.json": "f14bc87f37486aec542cbc0a63e4cc588360e09346f327bc87df075ce6e4641b",
+    "artifacts/final_image_protocol/20261201T133054245928Z/artifact_hashes.json": "6381020844580091b7539ae2996fa14e000a8464958de3410c5e0e2c0952c83e"
+  }
+}

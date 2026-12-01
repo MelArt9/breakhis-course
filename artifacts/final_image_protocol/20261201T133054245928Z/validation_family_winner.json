@@ -1,0 +1,11 @@
+{
+  "frozen_at": "2026-12-01T13:35:27.337408+00:00",
+  "rule": "max mean selected validation image F1 over5 folds among CNN/ConvNeXt B/Swin B; exact tie alphabetic family",
+  "family": "Swin",
+  "means": {
+    "CNN": 0.7687518908211478,
+    "ConvNeXt": 0.8028292898994497,
+    "Swin": 0.8074917003258726
+  },
+  "test_reads": 0
+}

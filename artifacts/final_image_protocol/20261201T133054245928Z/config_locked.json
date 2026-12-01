@@ -1,0 +1,69 @@
+{
+  "locked_at": "2026-12-01T13:30:55.176215+00:00",
+  "folds": [
+    "fold_1",
+    "fold_2",
+    "fold_3",
+    "fold_4",
+    "fold_5"
+  ],
+  "seed": 42,
+  "fresh_all_folds": true,
+  "side": 160,
+  "batch_size": 32,
+  "workers": 0,
+  "resize": "RGB PIL ImageOps.contain bilinear; centered gray128 letterbox",
+  "normalization": {
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "augmentation": "independent horizontal/vertical flips p=.5; contrast U(.9,1.1) about .5; brightness U(.9,1.1), clip0..1",
+  "optimizer": "AdamW",
+  "weight_decay": 0.0001,
+  "cnn": {
+    "epochs": 10,
+    "lr": 0.001
+  },
+  "A": {
+    "epochs": 5,
+    "lr": 0.001,
+    "trainable": "head"
+  },
+  "B": {
+    "epochs": 8,
+    "lr": 0.0001,
+    "trainable": "last features stage and head; Swin norm frozen",
+    "initialization": "selected A"
+  },
+  "selection": "EACH phase max validation IMAGE macro-F1; exact tie earliest epoch",
+  "threshold": 0.5,
+  "group_probability": "arithmetic mean over group images",
+  "family_winner_rule": "max mean selected validation image F1 over5 folds among CNN/ConvNeXt B/Swin B; exact tie alphabetic family",
+  "expected_checkpoints": 25,
+  "expected_history_rows": 180,
+  "max_hours": 2.0,
+  "source_recipe_sha256": "c95cada3be032ae1176622c4497f49f579ff8e0ab167c5f6de012b78c339f77f",
+  "script_sha256": "d5a49672888e5cf8b0716b2fe9a2ad4f912f6d01300b9a9d2608779543d3efcd",
+  "manifest_sha256": "bbc8de4a2b79c9829ba5f8d547d8c2496252fb0385fdcdbdd6e401e06dde036c",
+  "archive_sha256": "35a11e6aca3e5134ca6fe48f249558a3005d8a10a66bf3fc697e16f0abe018a8",
+  "pretrained_sha256": {
+    "convnext_tiny-983f1562.pth": "983f1562536e84ff750a1576fb08e54de751dbf2e17c0d8a4a13704341fdcd3d",
+    "swin_t-704ceda3.pth": "704ceda373461b0a224fcdddd75cd2a5e9f8064512ed47adbddef7f343fd147b"
+  },
+  "torch": "2.11.0+cu128",
+  "torchvision": "0.26.0+cu128",
+  "cuda": "12.8",
+  "python": "3.13.5 (tags/v3.13.5:6cb20a2, Jun 11 2025, 16:15:46) [MSC v.1943 64 bit (AMD64)]",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "deterministic": true,
+  "amp": "float16",
+  "layout": "channels_last"
+}

@@ -1,0 +1,7 @@
+{
+  "maps": 15,
+  "cases": 5,
+  "converged": 15,
+  "class_matches": 15,
+  "max_cpu_oof_probability_difference": 0.001515805721282959
+}

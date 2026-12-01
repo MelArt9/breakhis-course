@@ -1,0 +1,111 @@
+{
+  "run": "artifacts\\final_image_protocol\\20261201T133054245928Z",
+  "winner": {
+    "frozen_at": "2026-12-01T13:35:27.337408+00:00",
+    "rule": "max mean selected validation image F1 over5 folds among CNN/ConvNeXt B/Swin B; exact tie alphabetic family",
+    "family": "Swin",
+    "means": {
+      "CNN": 0.7687518908211478,
+      "ConvNeXt": 0.8028292898994497,
+      "Swin": 0.8074917003258726
+    },
+    "test_reads": 0
+  },
+  "expected_images": 1670,
+  "expected_groups": 70,
+  "scenarios": [
+    [
+      "clean",
+      null,
+      "Clean"
+    ],
+    [
+      "noise",
+      15,
+      "Шум σ=15"
+    ],
+    [
+      "noise",
+      35,
+      "Шум σ=35"
+    ],
+    [
+      "bright",
+      1.2,
+      "Ярче ×1,20"
+    ],
+    [
+      "bright",
+      1.45,
+      "Ярче ×1,45"
+    ],
+    [
+      "dark",
+      0.8,
+      "Темнее ×0,80"
+    ],
+    [
+      "dark",
+      0.55,
+      "Темнее ×0,55"
+    ],
+    [
+      "contrast",
+      0.8,
+      "Контраст ×0,80"
+    ],
+    [
+      "contrast",
+      0.5,
+      "Контраст ×0,50"
+    ],
+    [
+      "jpeg",
+      50,
+      "JPEG Q=50"
+    ],
+    [
+      "jpeg",
+      20,
+      "JPEG Q=20"
+    ]
+  ],
+  "noise_seed": 42,
+  "noise_rng": "PCG64 seeded per archive path by SHA256; same draw for both levels",
+  "corruption_stage": "native RGB uint8 before resize",
+  "jpeg_subsampling": "4:2:0",
+  "contrast_pivot": 127.5,
+  "clip": [
+    0,
+    255
+  ],
+  "rounding": "nearest ties to even",
+  "resize": "PIL bilinear contain160 + gray128",
+  "normalization_mean": [
+    0.48500001430511475,
+    0.4560000002384186,
+    0.4059999883174896
+  ],
+  "normalization_std": [
+    0.2290000021457672,
+    0.2240000069141388,
+    0.22499999403953552
+  ],
+  "threshold": 0.5,
+  "group_score": "mean image probability",
+  "gpu_protocol": "FP32 parameters/inputs; AMP float16; channels_last; deterministic; batch32",
+  "clean_atol": 1e-06,
+  "clean_rtol": 0,
+  "ig": {
+    "device": "CPU",
+    "dtype": "float32",
+    "target": "malignant_logit - benign_logit",
+    "baseline": "Gaussian radius10px on resized content; unchanged padding",
+    "quadrature": "adaptive nested trapezoids32->64->...->1024",
+    "relative_map_l1_tolerance": 0.1,
+    "completeness_tolerance": ".03 * max(1,abs(score_delta))",
+    "selection": "OOF-only deterministic median consensus TN/TP; maximize uncovered model FP/FN coverage then error count/path; disagreement new errors/spread/path; explicit exceptions",
+    "visual_scale": "individual symmetric99th percentile absolute signed pixel map",
+    "causal_claim": false
+  }
+}
